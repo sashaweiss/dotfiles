@@ -9,3 +9,7 @@ path=($path "$HOME/.local/bin")
 if command -v moat > /dev/null; then
   source <(moat --generate-completion-script zsh)
 fi
+
+if command -v gandalf > /dev/null; then
+  source <(gandalf --generate-completion-script zsh)
+fi
