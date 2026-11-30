@@ -35,7 +35,6 @@ is_mac || return 0
 
 mkdir -p "$HOME/.config/moat"
 ln -fs "$DOTFILES/util/moat/settings.json" "$HOME/.config/moat/settings.json"
-ln -fs "$DOTFILES/util/moat/mcp.json" "$HOME/.config/moat/mcp.json"
 
 mkdir -p "$HOME/Library/Application Support/Code/User"
 ln -fs "$DOTFILES/editors/vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
