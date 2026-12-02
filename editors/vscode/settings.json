@@ -22,8 +22,6 @@
     "workbench.editor.focusRecentEditorAfterClose": false,
     // Use a new empty file at startup
     "workbench.startupEditor": "newUntitledFile",
-    // Disable VSCode keyboard nav in lists in favor of Vim plugin's
-    "workbench.list.automaticKeyboardNavigation": false,
     // Pass Option through to tmux in the integrated terminal
     "terminal.integrated.macOptionIsMeta": true,
     // Show issues in the status bar
@@ -250,8 +248,6 @@
     ],
     "workbench.colorTheme": "Tomorrow Night Blue",
     "git.openRepositoryInParentFolders": "always",
-    "chat.titleBar.openInAgentsWindow.enabled": false,
-    "chat.titleBar.signIn.enabled": false,
     "workbench.browser.showInTitleBar": false,
     "update.showReleaseNotes": false
 }
