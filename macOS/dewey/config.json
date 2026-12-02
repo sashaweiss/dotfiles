@@ -1,3 +1,18 @@
 {
-  "hotKey": "command+space"
+  "applicationDirectories" : [
+    "/Applications",
+    "~/Applications",
+    "/System/Applications",
+    "/System/Cryptexes/App/System/Applications"
+  ],
+  "files" : [
+
+  ],
+  "hotKey" : "command+space",
+  "includeICloudDrive" : true,
+  "includeOpenWindows" : true,
+  "includeXcodeApplications" : true,
+  "searchedDirectories" : [
+    "~"
+  ]
 }
