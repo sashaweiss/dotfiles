@@ -36,9 +36,9 @@ is_mac || return 0
 mkdir -p "$HOME/.config/moat"
 ln -fs "$DOTFILES/util/moat/settings.json" "$HOME/.config/moat/settings.json"
 
-mkdir -p "$HOME/Library/Application Support/Code/User"
-ln -fs "$DOTFILES/editors/vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
-ln -fs "$DOTFILES/editors/vscode/keybindings.json" "$HOME/Library/Application Support/Code/User/keybindings.json"
+mkdir -p "$HOME/Library/Application Support/VSCodium/User"
+ln -fs "$DOTFILES/editors/vscode/settings.json" "$HOME/Library/Application Support/VSCodium/User/settings.json"
+ln -fs "$DOTFILES/editors/vscode/keybindings.json" "$HOME/Library/Application Support/VSCodium/User/keybindings.json"
 
 mkdir -p "$HOME/.config/dewey"
 ln -fs "$DOTFILES/macOS/dewey/config.json" "$HOME/.config/dewey/config.json"
