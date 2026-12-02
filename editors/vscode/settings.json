@@ -1,16 +1,16 @@
 {
-    ////////////////////////
-    // General appearance //
-    ////////////////////////
+    /////////////
+    // General //
+    /////////////
     "editor.fontFamily": "Natasha II",
     "editor.fontSize": 14,
     "terminal.integrated.fontFamily": "Natasha II",
     "terminal.integrated.fontSize": 14,
+    "workbench.colorTheme": "Tomorrow Night Blue",
     "workbench.sideBar.location": "left",
-    "workbench.colorCustomizations": {
-        "editorOverviewRuler.selectionHighlightForeground": "#00000000",
-        "editorOverviewRuler.rangeHighlightForeground": "#00000000"
-    },
+    "workbench.browser.showInTitleBar": false,
+    "editor.tabSize": 4,
+    "editor.minimap.enabled": false,
     "editor.rulers": [
         80
     ],
@@ -28,20 +28,22 @@
     "problems.showCurrentInStatus": true,
     // Remove the git sync button from the status bar
     "git.enableStatusBarSync": false,
-    // Explorer confirmation dialogs (I think only relevant for Windows)
+    // Open the parent git repo when opening a subfolder
+    "git.openRepositoryInParentFolders": "always",
+    "update.showReleaseNotes": false,
+    "terminal.integrated.initialHint": false,
+    "git.enableStatusBarSync": false
+    // Explorer confirmation dialogs
     "explorer.confirmDragAndDrop": false,
     "explorer.confirmDelete": false,
     // Ignore the freaking extension recommendations
     "extensions.ignoreRecommendations": true,
-    /////////////////////
-    // Editor behavior //
-    /////////////////////
-    "editor.tabSize": 4,
+    // Whitespace
     "files.trimTrailingWhitespace": true,
     "files.insertFinalNewline": true,
+    // Format
     "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
-    "editor.minimap.enabled": false,
     // Disable the stupid lightbulb and code lens stuff
     "editor.codeLens": false,
     "editor.lightbulb.enabled": "off",
@@ -62,10 +64,6 @@
         "*.resx": "xml",
         "*.json": "jsonc"
     },
-    //////////////////////////
-    // Rust-Analyzer plugin //
-    //////////////////////////
-    "rust-analyzer.completion.postfix.enable": false,
     ////////////////
     // Vim plugin //
     ////////////////
@@ -246,8 +244,7 @@
             ]
         }
     ],
-    "workbench.colorTheme": "Tomorrow Night Blue",
-    "git.openRepositoryInParentFolders": "always",
-    "workbench.browser.showInTitleBar": false,
-    "update.showReleaseNotes": false
+    ///////////////////
+    // Uncategorized //
+    ///////////////////
 }
