@@ -8,7 +8,6 @@
     "copyHostAgentConfigs" : true,
     "cpus" : 2,
     "envFile" : "~/.config/moat/envFile",
-    "gitAccessMode" : "write",
     "image" : "moat:swift",
     "memory" : "4G",
     "model" : "opus",
