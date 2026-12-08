@@ -5,7 +5,7 @@
     "addSkills" : [
 
     ],
-    "copyHostClaudeConfigs" : true,
+    "copyHostAgentConfigs" : true,
     "cpus" : 2,
     "envFile" : "~/.config/moat/envFile",
     "gitAccessMode" : "write",
